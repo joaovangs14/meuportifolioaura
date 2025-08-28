@@ -7,6 +7,7 @@ import SobreMim from "./paginas/SobreMim";
 import Projetos from "./paginas/Projetos";
 import ProjetosDetalhe from "./paginas/ProjetoDetalhe";
 import Contato from "./paginas/Contato";
+import NaoEncontrado from "./paginas/NaoEncontrado";
 
 function AppRoutes(){
     return (
@@ -19,6 +20,7 @@ function AppRoutes(){
             <Route path="/projetos" element={<Projetos/>} />
             <Route path="/contato" element={<Contato/>} />
             <Route path="/projetos/:id" element={<ProjetosDetalhe/>} />
+            <Route path="*" element={<NaoEncontrado/>} />
         </Routes>
         <Rodape/>
         </BrowserRouter>
