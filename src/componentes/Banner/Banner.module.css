@@ -1,0 +1,107 @@
+:root {
+    --cor-primaria: #4f46e5;
+    --cor-secundaria: #06b6d4;
+    --cor-destaque: #f59e0b;
+    --cor-texto: #1e293b;
+    --cor-fundo: #f8fafc;
+  }
+  
+  .bannerContainer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    min-height: 54vh;
+    padding: 2rem 4rem;
+    background-color: var(--cor-texto);
+  }
+  
+  .contentWrapper {
+    flex: 1;
+    max-width: 500px;
+  }
+  
+  .title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+    margin-bottom: 1rem;
+  }
+  
+  .subtitle {
+    font-size: 1.2rem;
+    color: var(--cor-texto);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+  }
+  
+  .buttonsContainer {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .primaryButton {
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+    background-color: var(--cor-texto);
+    border: 2px solid var(--cor-secundaria);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  
+  .primaryButton:hover {
+    background-color: var(--cor-secundaria);
+    color: white;
+  }
+  
+  .secondaryButton {
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: var(--cor-secundaria);
+    border: 2px solid var(--cor-secundaria);
+    border-radius: 6px;
+    text-decoration: none;
+    transition: all 0.2s ease;
+  }
+  
+  .secondaryButton:hover {
+    background-color: var(--cor-secundaria);
+    color: white;
+  }
+  
+  .imageWrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .bannerImage {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  }
+  
+  @media (max-width: 768px) {
+    .bannerContainer {
+      flex-direction: column;
+      text-align: center;
+      gap: 2rem;
+      padding: 2rem;
+    }
+  
+    .buttonsContainer {
+      justify-content: center;
+    }
+  
+    .bannerImage {
+      width: 100%;
+      max-width: 320px;
+    }
+  }
+  
